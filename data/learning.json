@@ -1,0 +1,102 @@
+[
+  {
+    "topic": "JavaScript | MDNMDN",
+    "summary": "JavaScript JavaScript (JS) is a lightweight interpreted (or just-in-time compiled) programming language with first-class functions. While it is most well-known as the scripting language for Web pages, many non-browser environments also use it, such as Node",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+  },
+  {
+    "topic": "Index | Node.js v25.8.1 Documentation",
+    "summary": "Skip to content Node.js About this documentationUsage and exampleAssertion testingAsynchronous context trackingAsync hooksBufferC++ addonsC/C++ addons with Node-APIC++ embedder APIChild processesClusterCommand-line optionsConsoleCryptoDebuggerDeprecated APIsDiagnostics ChannelDNSDomainEnvironment VariablesErrorsEventsFile systemGlobalsHTTPHTTP/2HTTPSInspectorInternationalizationModules: CommonJS modulesModules: ECMAScript modulesModules: node:module APIModules: PackagesModules: TypeScriptNetOSPathPerformance hooksPermissionsProcessPunycodeQuery stringsReadlineREPLReportSingle executable applicationsSQLiteStreamString decoderTest runnerTimersTLS/SSLTrace eventsTTYUDP/datagramURLUtilitiesV8VMWASIWeb Crypto APIWeb Streams APIWorker threadsZlibCode repository and issue trackerNode",
+    "source": "https://nodejs.org/en/docs"
+  },
+  {
+    "topic": "Express - Node.js web application framework",
+    "summary": "Express5.2",
+    "source": "https://expressjs.com/"
+  },
+  {
+    "topic": "Quick Start – React",
+    "summary": "Learn React Copy pageCopyQuick StartWelcome to the React documentation! This page will give you an introduction to 80% of the React concepts that you will use on a daily basis. You will learn How to create and nest components How to add markup and styles How to display data How to render conditions and lists How to respond to events and update the screen How to share data between components Creating and nesting components React apps are made out of components",
+    "source": "https://react.dev/learn"
+  },
+  {
+    "topic": "Programming language",
+    "summary": "A programming language is an engineered language for expressing computer programs. Programming languages typically allow software to be written in a human readable manner",
+    "source": "https://en.wikipedia.org/wiki/Programming_language"
+  },
+  {
+    "topic": "Machine learning",
+    "summary": "Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalize to unseen data, and thus perform tasks without explicit programming language instructions. Within a subdiscipline of machine learning, advances in the field of deep learning have allowed neural networks, a class of statistical algorithms, to surpass many previous machine learning approaches in performance",
+    "source": "https://en.wikipedia.org/wiki/Machine_learning"
+  },
+  {
+    "topic": "MDN Web DocsMDNMandala",
+    "summary": "Blog Celebrating 20 years of MDN MDN turns 20! Let's look at how we started, how MDN became the most trusted resource for web developers, the impact it's had on the open web, and yes, there's cake, too. Web APIs CSS Custom Highlight API The CSS Custom Highlight API provides a mechanism for styling arbitrary text ranges on a document by using JavaScript to create the ranges, and CSS to style them",
+    "source": "https://developer.mozilla.org/en-US/"
+  },
+  {
+    "topic": "HTML: HyperText Markup Language | MDNMDN",
+    "summary": "HTML: HyperText Markup Language HTML (HyperText Markup Language) is the most basic building block of the Web. It defines the meaning and structure of web content",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML"
+  },
+  {
+    "topic": "HTML elements reference - HTML | MDNMDN",
+    "summary": "HTML elements reference This page lists all the HTML elements, which are created using tags. They are grouped by function to help you find what you have in mind easily",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements"
+  },
+  {
+    "topic": "Global attributes - HTML | MDNMDN",
+    "summary": "Global attributes Global attributes are attributes common to all HTML elements; they can be used on all elements, though they may have no effect on some elements. Global attributes may be specified on all HTML elements, even those not specified in the standard",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes"
+  },
+  {
+    "topic": "HTML attribute reference - HTML | MDNMDN",
+    "summary": "HTML attribute reference Elements in HTML have attributes; these are additional values that configure the elements or adjust their behavior in various ways to meet the criteria the users want. In this article Attribute listContent versus IDL attributesBoolean AttributesEvent handler attributesSee also Attribute list Attribute Name Elements Description accept <form>, <input> List of types the server accepts, typically a file type",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes"
+  },
+  {
+    "topic": "HTML reference - HTML | MDNMDN",
+    "summary": "HTML reference This HTML reference describes all elements and attributes of HTML, including global attributes that apply to all elements. HTML element reference This page lists all the HTML elements, which are created using tags",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference"
+  },
+  {
+    "topic": "Using responsive images in HTML - HTML | MDNMDN",
+    "summary": "Using responsive images in HTML In this article, we'll learn about the concept of responsive images — images that work well on devices with widely differing screen sizes, resolutions, and other such features — and look at what tools HTML provides to help implement them. This helps to improve performance across different devices",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images"
+  },
+  {
+    "topic": "HTML cheatsheet for syntax and common tasks - HTML | MDNMDN",
+    "summary": "HTML cheatsheet for syntax and common tasks While using HTML it can be very handy to have an easy way to remember how to use HTML tags properly and how to apply them. MDN provides you with extended HTML reference documentation as well as a deep instructional set of HTML guides",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Cheatsheet"
+  },
+  {
+    "topic": "Using date and time formats in HTML - HTML | MDNMDN",
+    "summary": "Using date and time formats in HTML Certain HTML elements use date and/or time values. The formats of the strings that specify these values are described in this article",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Date_and_time_formats"
+  },
+  {
+    "topic": "HTML guides - HTML | MDNMDN",
+    "summary": "HTML guides This page lists the guides for using HTML. Content categoriesMost HTML elements are a member of one or more content categories — these categories group elements that share common characteristics",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides"
+  },
+  {
+    "topic": "SVG: Scalable Vector Graphics | MDNMDN",
+    "summary": "SVG: Scalable Vector Graphics Scalable Vector Graphics (SVG) is an XML-based markup language for describing two-dimensional based vector graphics. As such, it's a text-based, open Web standard for describing images that can be rendered cleanly at any size and are designed specifically to work well with other web standards including CSS, DOM, JavaScript, and SMIL",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/SVG"
+  },
+  {
+    "topic": "MathML | MDNMDN",
+    "summary": "MathML Baseline Widely available This feature is well established and works across many devices and browser versions. It’s been available across browsers since January 2023",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/MathML"
+  },
+  {
+    "topic": "XML: Extensible Markup Language | MDNMDN",
+    "summary": "XML: Extensible Markup Language The Extensible Markup Language is a strict serialization of the Document Object Model. EXSLTEXSLT is a set of extensions to XSLT organized into modules that provide functions for performing transformations on an XML document",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/XML"
+  },
+  {
+    "topic": "CSS: Cascading Style Sheets | MDNMDN",
+    "summary": "CSS: Cascading Style Sheets Cascading Style Sheets (CSS) is a stylesheet language used to describe the presentation of a document written in HTML or XML (including XML dialects such as SVG, MathML or XHTML). CSS describes how elements should be rendered on screen, on paper, in speech, or on other media",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS"
+  }
+]

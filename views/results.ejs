@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Search Results</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<div class="pages-container">
+    <div class="container">
+        <h1 class="logo"> Search</h1>
+        <form action="/search" method="GET">
+            <input type="text" name="q" value="<%= query %>" placeholder="Search the web" required />
+            <button type="submit"> Search </button>
+
+        </form>
+    </div>
+
+<h2>Results for "<%= query %>"</h2>
+
+
+<!-- Learning Result -->
+<% if (learning && learning.length > 0) { %>
+
+<div class="learning-box">
+
+<h3>📘 Learning Result</h3>
+
+<h4><%= learning[0].topic %></h4>
+<p><%- learning[0].summary %></p>
+
+<a href="<%= learning[0].source %>" target="_blank">
+Source
+</a>
+
+</div>
+
+<% } %>
+
+
+<% if (pages.length == 0) { %>
+ <p> No Results found</p>
+
+
+<% } else { %>
+<% pages.forEach(pages => { %>
+
+<div class="pages">
+
+<a href="<%= pages.url %>" target="_blank">
+<h3><%= pages.title %></h3>
+</a>
+<p><%= pages.url %></p>
+<p><%- pages.description %></p>
+
+</div>
+
+<% }) %>
+
+<% } %>
+
+</div>
+
+</body>
+</html>

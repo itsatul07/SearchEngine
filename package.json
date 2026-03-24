@@ -1,0 +1,19 @@
+{
+  "name": "searchengine",
+  "version": "1.0.0",
+  "description": "",
+  "main": "crawler/crawler.js",
+  "scripts": {
+    "start": "node crawler/crawler.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@elastic/elasticsearch": "^8.19.1",
+    "axios": "^1.13.6",
+    "cheerio": "^1.2.0",
+    "ejs": "^5.0.1",
+    "express": "^5.2.1"
+  }
+}
